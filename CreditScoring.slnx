@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CreditScoring.Api/CreditScoring.Api.csproj" />
+    <Project Path="src/CreditScoring.Application/CreditScoring.Application.csproj" />
+    <Project Path="src/CreditScoring.Domain/CreditScoring.Domain.csproj" />
+    <Project Path="src/CreditScoring.Infrastructure/CreditScoring.Infrastructure.csproj" />
+  </Folder>
+</Solution>
